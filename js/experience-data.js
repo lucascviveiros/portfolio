@@ -19,9 +19,9 @@ window.professionalExperience = [
     },
     {
         company: "HealthTech Brasil",
-        role: "CTO / XR Developer",
+        role: "Chief Technology Officer",
         location: "São Paulo, Brazil",
-        period: "Employment dates to be confirmed",
+        period: "May 2024 – January 2026",
         site: "https://www.healthtechbr.io/",
         logo: "https://www.healthtechbr.io/favicon.ico",
         mark: "HT",
@@ -34,8 +34,7 @@ window.professionalExperience = [
             "Remote training systems for universities and hospitals.",
             "MVP development and AI integration."
         ],
-        tags: ["Technical Leadership", "Software Architecture", "XR", "AI Integration", "Simulation", "SaaS"],
-        note: "Employment dates require confirmation."
+        tags: ["Technical Leadership", "Software Architecture", "XR", "AI Integration", "Simulation", "SaaS"]
     },
     {
         company: "VirtualiSurg",
