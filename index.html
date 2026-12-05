@@ -2,10 +2,10 @@
   <title>Portfolio</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- linking css file -->
-  <link rel="stylesheet" href="css/style.css">
-  <!-- bootstrap CDN -->
+  <!-- bootstrap local -->
   <link href="css/bootstrap.min.css" rel="stylesheet">
+  <!-- portfolio visual system -->
+  <link rel="stylesheet" href="css/style.css">
   <script src="js/bootstrap.bundle.min.js"></script>
   <!-- font awesome -->
   <script src="js/31149d48b0.js" crossorigin="anonymous"></script>
@@ -25,6 +25,9 @@
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Professional Experience</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#services">Skills</a>
@@ -56,57 +59,108 @@
         </div>
     </section>
 
-    <!-- about section-->
+    <!-- professional experience section -->
+    <section id="experience">
+        <div class="container mt-4 pt-4">
+            <div class="experience-heading">
+                <div>
+                    <span class="experience-kicker">Selected professional track</span>
+                    <h1>Professional Experience</h1>
+                </div>
+                <p>Engineering interactive systems across Brazil, Portugal and the Netherlands.</p>
+            </div>
+            <div id="experienceTimeline" class="experience-timeline" aria-live="polite"></div>
+        </div>
+    </section>
+
+    <!-- about section -->
     <section id="about">
         <div class="container mt-4 pt-4">
-            <h1 class="text-center">Part of my journey (if you have time)</h1>
-            <div class="row mt-4">
-                <div class="col-lg-4">
-                    <img src="images/MeJacket.png" class="imageAboutPage" alt>
+            <div class="about-heading">
+                <h1>Beyond the Code</h1>
+                <p class="about-subtitle">Computer Scientist &amp; Software Engineer</p>
+            </div>
 
-                    &nbsp &nbsp &nbsp &nbsp Trying to debug Portugal's winter.
-                </div>
+            <div class="about-intro-grid">
+                <figure class="about-portrait">
+                    <img src="images/MeJacket.png" class="imageAboutPage" alt="Lucas Viveiros">
+                </figure>
 
-                <div class="col-lg-8">
-                    <!--<p> 
-                        Brazilian living in Portugal  
-                    </p>-->
-                    <div class="row mt-3">
-                        <div class="col-md-6">
-                            <ul>
-                                <li>Name: Lucas Viveiros.</li>
-                                <li>Unity / XR Developer.</li>
-                                <!-- <li><s>Occupation: Senior XR Technician.</s>-->
-                                    <li>Occupation: CTO / XR Developer (https://www.healthtechbr.io/)
-                            </ul>
-                        </div>
-
-                        <div class="col-md-6">
-                            <ul>
-                                <li>Healthy: gym, sun and nature.</li>
-                            </ul>
-                        </div>
+                <div class="about-overview">
+                    <div class="about-copy">
+                        <p>I am a Computer Scientist and Software Engineer focused on building interactive systems with Unity, C#, and immersive technologies. My background combines software development, research, and hands-on technical problem solving.</p>
+                        <p>My work spans real-time experiences for desktop, WebGL, Android, iOS, VR, AR, and mixed reality. I have worked with HoloLens, Magic Leap, Oculus Quest, and HTC Vive, integrating SDKs such as MRTK, Vuforia, Oculus, XR Interaction Toolkit, VRTK, ARDK, Immersal, and VirtualGrasp.</p>
+                        <p>I am especially interested in real-time rendering, shaders, animation systems, and the architecture of engines that support immersive products. My path includes a bachelor's degree at UTFPR, a double-degree experience in Europe, a master's thesis focused on HoloLens, research and development since 2018, and current work as CTO / XR Developer at <a href="https://www.healthtechbr.io/" target="_blank">HealthtechBR</a>.</p>
                     </div>
-                    <div class="row mt-3">
-                        <p class="indent" style="font-size:small"><i>
-In the age of information technology and thanks to the advancements of the internet, anyone can become self-educated and continuously learn in a field that piques their interest. This is a great opportunity that we can take advantage of today. 
-I am a naturally curious individual. Since my early childhood, I was captivated by the process of creating new toys with my Lego blocks. It's truly eye-opening how a simple toy can reshape one's perspective on how things work. 
-Later, this sparked curiosity led me to engage with computer hardware at the age of 16 when I started learning the basics of electronic mobile devices and component soldering in a technical course at Artur Alvin station in São Paulo. 
-At that time, I didn't have a car, so I had to wake up at 5:50 AM to take a bus (and a subway) to arrive at the course on time. 
-Life wasn't easy.<br><br>Nonetheless, nothing could stop me from continuously advancing and building my career.
-After school, I began working in a technical assistance department in Penha-Guarulhos (SP). In this job, I had to deal directly with customers and repair their mobile devices. 
-Sometimes there were unusual cases, like when a client wanted to unlock her husband's cell phone just to find out if he was cheating on her. Life was getting interesting (laughs). 
-<br><br>Times have changed, and I started to become more mature and began my bachelor's course at UTFPR. Missing my family and friends yelled out loud.
-I was living 23 hours away from home by bus. But it was worth it. Besides the great course, I met new people and started to enjoy electronic music and attend festivals (at that time, I didn't know I would become a DJ for a while).
-<br><br>However, my interest in various fields, such as music, led me to start studying guitar chords and electronic music composition. 
-My playlist was a mix of Daft Punk with Pink Floyd (quite eclectic, right?). Due to this, my bachelor's thesis aimed to recognize guitar chords for scale generation using some artificial intelligence (please don't ask me if TensorFlow existed at that time). 
-After going through a selection process, I managed to go to Europe and started my double degree at both universities. Thus, my master's thesis focused on the HoloLens device was born. This opened doors for me later on. Working with Magic Leap and living in Amsterdam was a dream, and I achieved it with the Erasmus program.  
-<br><br>Currently, I live in São Paulo and finally near my family. Now, I am open to new opportunities and experiences in life. Thank you for reading a short part of my life. Because life goes on!
-</i></p>
+
+                    <div class="about-meta">
+                        <span>Unity / XR Development</span>
+                        <span>Real-time Systems</span>
+                        <span>Research &amp; Development</span>
                     </div>
                 </div>
             </div>
-    </div></section>
+
+            <div class="about-block core-interests">
+                <div class="about-block-heading">
+                    <span class="about-index">01</span>
+                    <h2>Core Interests</h2>
+                </div>
+                <div class="interest-tags" aria-label="Core technical interests">
+                    <span>Real-time Rendering</span>
+                    <span>Engine Architecture</span>
+                    <span>Unity &amp; C#</span>
+                    <span>Shaders &amp; VFX</span>
+                    <span>XR Systems</span>
+                    <span>Spatial Computing</span>
+                    <span>Technical Prototyping</span>
+                    <span>Research &amp; Development</span>
+                </div>
+            </div>
+
+            <div class="about-block engineering-journey">
+                <div class="about-block-heading">
+                    <span class="about-index">02</span>
+                    <h2>Engineering Journey</h2>
+                </div>
+                <ol class="journey-timeline">
+                    <li>
+                        <span class="journey-marker"></span>
+                        <div><h3>Technical Foundations</h3><p>Electronics, mobile device repair, and component soldering formed the first practical layer of my technical background.</p></div>
+                    </li>
+                    <li>
+                        <span class="journey-marker"></span>
+                        <div><h3>Computer Science</h3><p>Bachelor's degree at UTFPR, including a thesis on guitar chord recognition and scale generation using artificial intelligence.</p></div>
+                    </li>
+                    <li>
+                        <span class="journey-marker"></span>
+                        <div><h3>European Academic Track</h3><p>Double-degree experience in Europe and a master's thesis focused on Microsoft HoloLens.</p></div>
+                    </li>
+                    <li>
+                        <span class="journey-marker"></span>
+                        <div><h3>Immersive Systems</h3><p>Magic Leap project work in Amsterdam through the Erasmus program, expanding my focus on mixed reality and spatial interaction.</p></div>
+                    </li>
+                    <li>
+                        <span class="journey-marker"></span>
+                        <div><h3>Current Practice</h3><p>CTO / XR Developer at HealthtechBR, alongside research and development work in immersive technologies since 2018.</p></div>
+                    </li>
+                </ol>
+            </div>
+
+            <details class="personal-journey">
+                <summary>My Personal Journey <span aria-hidden="true">+</span></summary>
+                <div class="personal-journey-copy">
+                    <p>In the age of information technology and thanks to the advancements of the internet, anyone can become self-educated and continuously learn in a field that piques their interest. This is a great opportunity that we can take advantage of today. I am a naturally curious individual. Since my early childhood, I was captivated by the process of creating new toys with my Lego blocks. It's truly eye-opening how a simple toy can reshape one's perspective on how things work.</p>
+                    <p>Later, this sparked curiosity led me to engage with computer hardware at the age of 16 when I started learning the basics of electronic mobile devices and component soldering in a technical course at Artur Alvin station in São Paulo. At that time, I didn't have a car, so I had to wake up at 5:50 AM to take a bus (and a subway) to arrive at the course on time. Life wasn't easy. Nonetheless, nothing could stop me from continuously advancing and building my career.</p>
+                    <p>After school, I began working in a technical assistance department in Penha-Guarulhos (SP). In this job, I had to deal directly with customers and repair their mobile devices. Sometimes there were unusual cases, like when a client wanted to unlock her husband's cell phone just to find out if he was cheating on her. Life was getting interesting (laughs).</p>
+                    <p>Times have changed, and I started to become more mature and began my bachelor's course at UTFPR. Missing my family and friends yelled out loud. I was living 23 hours away from home by bus. But it was worth it. Besides the great course, I met new people and started to enjoy electronic music and attend festivals (at that time, I didn't know I would become a DJ for a while).</p>
+                    <p>However, my interest in various fields, such as music, led me to start studying guitar chords and electronic music composition. My playlist was a mix of Daft Punk with Pink Floyd (quite eclectic, right?). Due to this, my bachelor's thesis aimed to recognize guitar chords for scale generation using some artificial intelligence (please don't ask me if TensorFlow existed at that time).</p>
+                    <p>After going through a selection process, I managed to go to Europe and started my double degree at both universities. Thus, my master's thesis focused on the HoloLens device was born. This opened doors for me later on. Working with Magic Leap and living in Amsterdam was a dream, and I achieved it with the Erasmus program.</p>
+                    <p>Currently, I live in São Paulo and finally near my family. Now, I am open to new opportunities and experiences in life. Thank you for reading a short part of my life. Because life goes on!</p>
+                </div>
+            </details>
+        </div>
+    </section>
 
     <!-- services section-->
     <section id="services">
@@ -485,7 +539,8 @@ After going through a selection process, I managed to go to Europe and started m
     </footer>
 
     <!-- load javascript after loading all html content -->
-    <script src="js/script.js"></script>
+    <script src="js/experience-data.js?v=1"></script>
+    <script src="js/script.js?v=2"></script>
 
 
 
