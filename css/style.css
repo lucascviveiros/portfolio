@@ -903,6 +903,14 @@ p {
     padding: 0;
 }
 
+#portfolio .project-demo-video {
+    object-fit: contain;
+}
+
+#mujoco-physics-lab {
+    scroll-margin-top: 6rem;
+}
+
 #portfolio .card-body,
 #apps .card-body,
 #research .card-body {
